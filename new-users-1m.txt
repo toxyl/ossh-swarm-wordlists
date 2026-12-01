@@ -28,6 +28,7 @@ setup
 kms
 smbuser
 karim
+belkinstyle
 barman
 matic
 ravi
@@ -95,7 +96,6 @@ micaiah
 lavik
 shin'ya
 drydock3
-testrsync
 hyu
 makiyah
 paityn

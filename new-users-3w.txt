@@ -27,6 +27,7 @@ setup
 kms
 smbuser
 karim
+belkinstyle
 barman
 matic
 ravi
