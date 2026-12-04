@@ -22,8 +22,8 @@ backuply
 0
 brute
 tbds
-frontend
 ian
+frontend
 ollama
 user02
 tt
@@ -49,7 +49,6 @@ firewall
 damien
 caddy
 ttt
-francesco
 liu
 sshtunnel
 irfan
@@ -61,7 +60,6 @@ gera
 player
 lawrence
 mp
-light
 naveen
 enisa
 ash
@@ -115,8 +113,6 @@ tangzhenshuang
 ens
 dataTeeznar
 shawna
-root:q,ZDf
-root:
 Root:
 root:bgsM0R3s3cur3!
 envios
@@ -128,8 +124,6 @@ micaiah
 lavik
 shin'ya
 drydock3
-emmeline
-adobe
 felisha
 grayce
 isobel
@@ -171,3 +165,4 @@ yoshiro
 xkliu
 sdj
 aktsxvnewv
+andres@123
