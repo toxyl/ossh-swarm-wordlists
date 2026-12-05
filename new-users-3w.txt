@@ -42,8 +42,8 @@ sakura
 jona
 mythtv
 oracle2
-player
 lawrence
+player
 mp
 naveen
 ash
@@ -74,6 +74,8 @@ kishan
 gamemaster
 robyn
 vali
+migel
+oakley
 tekand
 dataTeeznar
 shawna
