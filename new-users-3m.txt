@@ -12,8 +12,8 @@ amax
 edge
 tony
 dst
-cowrie
 alpha
+cowrie
 amrita
 sys
 leonardo
@@ -43,8 +43,8 @@ geoserver
 foo
 tania
 sandbox
-st
 r
+st
 firewall
 damien
 caddy

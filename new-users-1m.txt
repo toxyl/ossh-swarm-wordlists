@@ -34,7 +34,6 @@ ravi
 henry
 geoserver
 foo
-tania
 sandbox
 firewall
 damien
@@ -50,14 +49,12 @@ oracle2
 player
 mp
 naveen
-enisa
 ash
 pranav
 icp
 ac
 deepspeed
 zahid
-bao
 ilya
 zxg
 novinhost
@@ -78,7 +75,6 @@ testi
 fluqueta
 winter
 oleh
-yinghe
 yoyo
 kishan
 gamemaster
@@ -98,8 +94,6 @@ micaiah
 lavik
 shin'ya
 drydock3
-makiyah
-paityn
 esequiel
 sdmy
 yuxuejiao
