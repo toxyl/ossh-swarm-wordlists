@@ -38,6 +38,7 @@ belkinstyle
 barman
 matic
 ravi
+jonathan
 henry
 geoserver
 foo
@@ -77,6 +78,7 @@ novinhost
 highgo
 MC
 katie
+ins
 zzg
 iso
 odoo8
@@ -125,8 +127,6 @@ micaiah
 lavik
 shin'ya
 drydock3
-ain
-iyonna
 RSBCMON
 joscelyn
 julieann
